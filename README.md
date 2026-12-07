@@ -7,6 +7,11 @@ Two interactive frontend form experiments using HTML, CSS and vanilla JavaScript
 | [Runaway Login](runaway-login/) | Dark login form, evasive button, live input validation |
 | [Sliding Auth UI](sliding-auth-ui/) | Animated login/registration panels, password visibility toggle, simulated loading state |
 
+
+## Visual demonstration
+
+Recommended screenshots: the Runaway Login form and both states of the Sliding Auth UI. Actual application screenshots are not yet included.
+
 ## Run locally
 
 Open `index.html` in a browser or use VS Code Live Server. Internet access is needed for the external icon libraries and Google Fonts.
