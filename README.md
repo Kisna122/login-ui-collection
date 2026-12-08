@@ -24,7 +24,11 @@ Two interactive frontend form experiments using HTML, CSS and vanilla JavaScript
 
 <p align="center"><img src="screenshots/runaway-login.webp" width="340" alt="Dark login form with live input validation"></p>
 
-These visuals show frontend interactions only, not real authentication. The animated preview uses the supplied screen recording.
+**Moving button and validation demo**
+
+![Runaway login interaction](screenshots/runaway-demo.gif)
+
+These visuals show frontend interactions only, not real authentication. The animated previews use the supplied screen recordings.
 
 ## Run locally
 
