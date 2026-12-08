@@ -8,9 +8,23 @@ Two interactive frontend form experiments using HTML, CSS and vanilla JavaScript
 | [Sliding Auth UI](sliding-auth-ui/) | Animated login/registration panels, password visibility toggle, simulated loading state |
 
 
-## Visual demonstration
+## Screenshots & animation
 
-Recommended screenshots: the Runaway Login form and both states of the Sliding Auth UI. Actual application screenshots are not yet included.
+### Sliding Auth UI
+
+| Login | Registration |
+| --- | --- |
+| ![Sliding login form](screenshots/sliding-login.webp) | ![Sliding registration form](screenshots/sliding-registration.webp) |
+
+**Panel transition demo**
+
+![Animated login and registration panel transition](screenshots/sliding-demo.gif)
+
+### Runaway Login
+
+<p align="center"><img src="screenshots/runaway-login.webp" width="340" alt="Dark login form with live input validation"></p>
+
+These visuals show frontend interactions only, not real authentication. The animated preview uses the supplied screen recording.
 
 ## Run locally
 
